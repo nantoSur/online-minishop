@@ -1,4 +1,4 @@
-# MS Fashion — PHP Shopping Website
+# Veloura Fashion. — PHP Shopping Website
 
 ## Architecture
 
